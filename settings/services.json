@@ -1,0 +1,30 @@
+{
+	"game": {
+		"name": "UNKNOW GAME",
+		"appid": "UNKNOW"
+	},
+	"needExecNative": true,
+	"configs": [
+		{
+			"appid": "604066179",
+			"services": [
+				{
+					"service_id": "235",
+					"enable": true
+				}
+			]
+		},
+		{
+			"appid": "UNKNOW"
+		},
+		{
+			"appid": "659402382",
+			"services": [
+				{
+					"service_id": "235",
+					"enable": false
+				}
+			]
+		}
+	]
+}
